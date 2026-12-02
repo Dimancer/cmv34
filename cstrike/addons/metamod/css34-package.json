@@ -1,0 +1,16 @@
+{
+  "line": "sm13-latest",
+  "sm_version": "1.13.0.7496",
+  "sm_product_version": "1.13.0",
+  "sm_commit": "a830fd1dd6f69f57a6cd774eec883307a70a889b",
+  "mm_version": "1.12.0-git1230",
+  "mm_product_version": "1.12.0-dev",
+  "mm_commit": "1ef6f24512801c24998a8b2939428f8ce44ad341",
+  "extension_api": 11,
+  "extension_api_min": 9,
+  "metamod_binary": "metamod.2.ep1",
+  "metamod_binaries": ["metamod.1.ep1", "metamod.2.ep1"],
+  "legacy_bridge": true,
+  "min_glibc": "2.17",  "css34_pack_commit": "842ea7904de8f2bd29e79b4ca1b126de4129a9ab",
+  "build_date": "2026-11-30T14:32:27Z"
+}

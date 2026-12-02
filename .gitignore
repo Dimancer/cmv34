@@ -1,0 +1,9 @@
+*.zip
+*.log
+logs/
+.git.bitbucket/
+.git/
+Dockerfile
+.dockerignore
+lddebug.log
+ld2.log
