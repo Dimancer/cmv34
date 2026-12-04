@@ -7,6 +7,7 @@ Native dedicated server for **Counter-Strike: Source v34** (eSTEAMATiON) with a 
 | Component | Version |
 |---|---|
 | CS:S Dedicated | build 4100 (i386) |
+| **Improved SRCDS** | improved-srcds-v34 (hy1ex) — 100-tick physics, anti-exploit, crash fixes |
 | eSTEAMATiON | v2.0 RC9 |
 | MetaMod:Source | 1.12.0 |
 | SourceMod | 1.13.0 |
@@ -47,6 +48,12 @@ sudo apt install libstdc++6:i386 libgcc-s1:i386 zlib1g:i386 screen -y
 ## 🧹 Stripper
 
 Removes by default: weapons, ammo, items, junk props and effects.
+
+## 🙏 Credits
+
+- **hy1ex** — [improved-srcds-v34](https://github.com/hy1ex/improved-srcds-v34): rebuilt `server_i486.so` with 100-tickrate physics, anti-exploit input hardening, crash/security fixes and 48 CS:GO feature ports.
+- **Leon (Dimancer)** — original CMv34 server build (eSTEAMATiON + MetaMod + SourceMod + Stripper + ClientMod).
+- **eSTEAMATiON**, **MetaMod:Source**, **SourceMod**, **Stripper:Source**, **ClientMod** — respective authors.
 
 ## 👤 Author
 
